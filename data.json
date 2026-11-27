@@ -2860,6 +2860,35 @@
     "page": null
   },
   {
+    "id": "bcd24494d6",
+    "title": "柿とクリームチーズの生ハム巻き",
+    "source": {
+      "type": "threads",
+      "url": "https://www.threads.com/share/BATlqRQ-I0/",
+      "handle": "@afro.ptc"
+    },
+    "media": {
+      "type": "none",
+      "file": null
+    },
+    "ingredients": [
+      "柿",
+      "クリームチーズ",
+      "生ハム"
+    ],
+    "ingredients_detail": [],
+    "tags": [
+      "threads",
+      "食",
+      "レシピ",
+      "おつまみ"
+    ],
+    "nutrition": null,
+    "steps": [],
+    "caption_excerpt": "いいですか？ワインをシバきたい時は、柿にクリームチーズをペッと塗って生ハムで巻くのです。 柿はできるだけ じゅーしーなヤツね。 では熱燗いただきます。",
+    "page": null
+  },
+  {
     "id": "d39915c543",
     "title": "ミニトマトとアールグレイの前菜",
     "source": {
